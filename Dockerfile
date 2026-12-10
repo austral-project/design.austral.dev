@@ -44,6 +44,16 @@ COPY --from=vendor --chown=www-data:www-data /home/www-data/website ./
 COPY --from=assets --chown=www-data:www-data /home/www-data/website/public/build ./public/build
 COPY --from=assets --chown=www-data:www-data /home/www-data/website/storybook-static/ ./public/
 RUN mkdir -p var && chown -R www-data:www-data var
+# Build metadata (not secret), given by the Image workflow; defaults for a plain local "docker build". At the end of
+# the stage: a new value only rebuilds this layer.
+ARG BUILD_DATE="unknown"
+ARG BUILD_VERSION="local"
+ARG BUILD_BRANCH="local"
+ARG BUILD_COMMIT="local"
+ENV BUILD_DATE=${BUILD_DATE} \
+    BUILD_VERSION=${BUILD_VERSION} \
+    BUILD_BRANCH=${BUILD_BRANCH} \
+    BUILD_COMMIT=${BUILD_COMMIT}
 CMD ["php-fpm"]
 
 # ---------- Nginx: the public folder only ----------
@@ -55,3 +65,13 @@ COPY docker/nginx/storybook.conf /overrides/server.d/storybook.conf
 # The Storybook shows the stories in an iframe of the same site (iframe.html): australproject/nginx sends
 # X-Frame-Options: DENY by default, SAMEORIGIN still refuses any other site
 ENV X_FRAME_OPTIONS=SAMEORIGIN
+# Build metadata (not secret), given by the Image workflow; defaults for a plain local "docker build". At the end of
+# the stage: a new value only rebuilds this layer.
+ARG BUILD_DATE="unknown"
+ARG BUILD_VERSION="local"
+ARG BUILD_BRANCH="local"
+ARG BUILD_COMMIT="local"
+ENV BUILD_DATE=${BUILD_DATE} \
+    BUILD_VERSION=${BUILD_VERSION} \
+    BUILD_BRANCH=${BUILD_BRANCH} \
+    BUILD_COMMIT=${BUILD_COMMIT}
