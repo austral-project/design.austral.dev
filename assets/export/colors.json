@@ -132,6 +132,216 @@
     "css": "--base-sg",
     "sass": "$base-sg"
   },
+  "button-solid-primary-additional-color": {
+    "entitled": "button-solid-primary-additional-color",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-primary-additional-color",
+    "sass": "$button-solid-primary-additional-color"
+  },
+  "button-solid-primary-additional-color-hover": {
+    "entitled": "button-solid-primary-additional-color-hover",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-primary-additional-color-hover",
+    "sass": "$button-solid-primary-additional-color-hover"
+  },
+  "button-solid-primary-background-color": {
+    "entitled": "button-solid-primary-background-color",
+    "color": "rgba(47, 111, 209, 1.00)",
+    "hexa": "#2F6FD1",
+    "css": "--button-solid-primary-background-color",
+    "sass": "$button-solid-primary-background-color"
+  },
+  "button-solid-primary-background-color-hover": {
+    "entitled": "button-solid-primary-background-color-hover",
+    "color": "rgba(59, 123, 224, 1.00)",
+    "hexa": "#3B7BE0",
+    "css": "--button-solid-primary-background-color-hover",
+    "sass": "$button-solid-primary-background-color-hover"
+  },
+  "button-solid-primary-border-color": {
+    "entitled": "button-solid-primary-border-color",
+    "color": "rgba(47, 111, 209, 1.00)",
+    "hexa": "#2F6FD1",
+    "css": "--button-solid-primary-border-color",
+    "sass": "$button-solid-primary-border-color"
+  },
+  "button-solid-primary-border-color-hover": {
+    "entitled": "button-solid-primary-border-color-hover",
+    "color": "rgba(59, 123, 224, 1.00)",
+    "hexa": "#3B7BE0",
+    "css": "--button-solid-primary-border-color-hover",
+    "sass": "$button-solid-primary-border-color-hover"
+  },
+  "button-solid-primary-entitled-color": {
+    "entitled": "button-solid-primary-entitled-color",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-primary-entitled-color",
+    "sass": "$button-solid-primary-entitled-color"
+  },
+  "button-solid-primary-entitled-color-hover": {
+    "entitled": "button-solid-primary-entitled-color-hover",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-primary-entitled-color-hover",
+    "sass": "$button-solid-primary-entitled-color-hover"
+  },
+  "button-solid-primary-icon-color": {
+    "entitled": "button-solid-primary-icon-color",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-primary-icon-color",
+    "sass": "$button-solid-primary-icon-color"
+  },
+  "button-solid-primary-icon-color-hover": {
+    "entitled": "button-solid-primary-icon-color-hover",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-primary-icon-color-hover",
+    "sass": "$button-solid-primary-icon-color-hover"
+  },
+  "button-solid-secondary-additional-color": {
+    "entitled": "button-solid-secondary-additional-color",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-secondary-additional-color",
+    "sass": "$button-solid-secondary-additional-color"
+  },
+  "button-solid-secondary-additional-color-hover": {
+    "entitled": "button-solid-secondary-additional-color-hover",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-secondary-additional-color-hover",
+    "sass": "$button-solid-secondary-additional-color-hover"
+  },
+  "button-solid-secondary-background-color": {
+    "entitled": "button-solid-secondary-background-color",
+    "color": "rgba(35, 134, 54, 1.00)",
+    "hexa": "#238636",
+    "css": "--button-solid-secondary-background-color",
+    "sass": "$button-solid-secondary-background-color"
+  },
+  "button-solid-secondary-background-color-hover": {
+    "entitled": "button-solid-secondary-background-color-hover",
+    "color": "rgba(46, 160, 67, 1.00)",
+    "hexa": "#2EA043",
+    "css": "--button-solid-secondary-background-color-hover",
+    "sass": "$button-solid-secondary-background-color-hover"
+  },
+  "button-solid-secondary-border-color": {
+    "entitled": "button-solid-secondary-border-color",
+    "color": "rgba(35, 134, 54, 1.00)",
+    "hexa": "#238636",
+    "css": "--button-solid-secondary-border-color",
+    "sass": "$button-solid-secondary-border-color"
+  },
+  "button-solid-secondary-border-color-hover": {
+    "entitled": "button-solid-secondary-border-color-hover",
+    "color": "rgba(46, 160, 67, 1.00)",
+    "hexa": "#2EA043",
+    "css": "--button-solid-secondary-border-color-hover",
+    "sass": "$button-solid-secondary-border-color-hover"
+  },
+  "button-solid-secondary-entitled-color": {
+    "entitled": "button-solid-secondary-entitled-color",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-secondary-entitled-color",
+    "sass": "$button-solid-secondary-entitled-color"
+  },
+  "button-solid-secondary-entitled-color-hover": {
+    "entitled": "button-solid-secondary-entitled-color-hover",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-secondary-entitled-color-hover",
+    "sass": "$button-solid-secondary-entitled-color-hover"
+  },
+  "button-solid-secondary-icon-color": {
+    "entitled": "button-solid-secondary-icon-color",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-secondary-icon-color",
+    "sass": "$button-solid-secondary-icon-color"
+  },
+  "button-solid-secondary-icon-color-hover": {
+    "entitled": "button-solid-secondary-icon-color-hover",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-secondary-icon-color-hover",
+    "sass": "$button-solid-secondary-icon-color-hover"
+  },
+  "button-solid-tertiary-additional-color": {
+    "entitled": "button-solid-tertiary-additional-color",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-tertiary-additional-color",
+    "sass": "$button-solid-tertiary-additional-color"
+  },
+  "button-solid-tertiary-additional-color-hover": {
+    "entitled": "button-solid-tertiary-additional-color-hover",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-tertiary-additional-color-hover",
+    "sass": "$button-solid-tertiary-additional-color-hover"
+  },
+  "button-solid-tertiary-background-color": {
+    "entitled": "button-solid-tertiary-background-color",
+    "color": "rgba(182, 35, 36, 1.00)",
+    "hexa": "#B62324",
+    "css": "--button-solid-tertiary-background-color",
+    "sass": "$button-solid-tertiary-background-color"
+  },
+  "button-solid-tertiary-background-color-hover": {
+    "entitled": "button-solid-tertiary-background-color-hover",
+    "color": "rgba(218, 54, 51, 1.00)",
+    "hexa": "#DA3633",
+    "css": "--button-solid-tertiary-background-color-hover",
+    "sass": "$button-solid-tertiary-background-color-hover"
+  },
+  "button-solid-tertiary-border-color": {
+    "entitled": "button-solid-tertiary-border-color",
+    "color": "rgba(182, 35, 36, 1.00)",
+    "hexa": "#B62324",
+    "css": "--button-solid-tertiary-border-color",
+    "sass": "$button-solid-tertiary-border-color"
+  },
+  "button-solid-tertiary-border-color-hover": {
+    "entitled": "button-solid-tertiary-border-color-hover",
+    "color": "rgba(218, 54, 51, 1.00)",
+    "hexa": "#DA3633",
+    "css": "--button-solid-tertiary-border-color-hover",
+    "sass": "$button-solid-tertiary-border-color-hover"
+  },
+  "button-solid-tertiary-entitled-color": {
+    "entitled": "button-solid-tertiary-entitled-color",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-tertiary-entitled-color",
+    "sass": "$button-solid-tertiary-entitled-color"
+  },
+  "button-solid-tertiary-entitled-color-hover": {
+    "entitled": "button-solid-tertiary-entitled-color-hover",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-tertiary-entitled-color-hover",
+    "sass": "$button-solid-tertiary-entitled-color-hover"
+  },
+  "button-solid-tertiary-icon-color": {
+    "entitled": "button-solid-tertiary-icon-color",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-tertiary-icon-color",
+    "sass": "$button-solid-tertiary-icon-color"
+  },
+  "button-solid-tertiary-icon-color-hover": {
+    "entitled": "button-solid-tertiary-icon-color-hover",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--button-solid-tertiary-icon-color-hover",
+    "sass": "$button-solid-tertiary-icon-color-hover"
+  },
   "color-1-10": {
     "entitled": "color-1-10",
     "color": "rgba(242, 242, 242, 1.00)",
