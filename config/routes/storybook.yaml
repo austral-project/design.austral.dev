@@ -1,0 +1,33 @@
+# Routes of the project called by the stories of austral/design-bundle
+# (storybook/_helper/renderTwig.js: POST /storybook/render/{component})
+app_storybook_render:
+  path:         /storybook/render/{component}
+  controller:   app.controller.storybook::renderComponent
+  methods:      [POST]
+  requirements:
+    component:  '[A-Za-z0-9:_-]+'
+
+app_storybook_page:
+  path:         /storybook/page/{pagename}
+  controller:   app.controller.storybook::renderPage
+  methods:      [GET]
+  requirements:
+    pagename:   '[a-z0-9/-]+'
+
+app_storybook_latest:
+  path:         /storybook/latest/{file}
+  controller:   app.controller.storybook::source
+  methods:      [GET]
+  requirements:
+    file:       '[A-Za-z0-9._/-]+'
+
+app_storybook_download:
+  path:         /storybook/download/{file}
+  controller:   app.controller.storybook::download
+  methods:      [GET]
+  requirements:
+    file:       '[A-Za-z0-9._/-]+'
+
+# Routes of sensiolabs/storybook-bundle (rendering of the "twig" templates of the stories: /_storybook/...)
+storybook:
+    resource:     '@StorybookBundle/config/routes.php'

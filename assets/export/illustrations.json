@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "Logos",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/storybook.png"
+  },
+  {
+    "category": "Logos",
+    "background": "",
+    "url": "/bundles/australdesign/images/logo.svg"
+  },
+  {
+    "category": "Logos",
+    "background": "",
+    "url": "/bundles/australdesign/images/logo.png"
+  },
+  {
+    "category": "Logos",
+    "background": "",
+    "url": "/bundles/australdesign/images/logo-app.svg"
+  },
+  {
+    "category": "Logos",
+    "background": "",
+    "url": "/bundles/australdesign/images/logo-app.png"
+  },
+  {
+    "category": "Logos",
+    "background": "",
+    "url": "/bundles/australdesign/images/logo-with-text.svg"
+  },
+  {
+    "category": "Logos",
+    "background": "",
+    "url": "/bundles/australdesign/images/logo-with-text.png"
+  },
+  {
+    "category": "Avatars",
+    "background": "",
+    "url": "/bundles/australdesign/images/avatar.svg"
+  },
+  {
+    "category": "Avatars",
+    "background": "",
+    "url": "/bundles/australdesign/images/avatar.png"
+  },
+  {
+    "category": "Pictures",
+    "background": "",
+    "url": "/bundles/australdesign/images/austral.jpg"
+  },
+  {
+    "category": "Administration",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/admin/img-file.svg"
+  },
+  {
+    "category": "Administration",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/admin/img-folder.svg"
+  },
+  {
+    "category": "Administration",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/admin/picto/delete.svg"
+  },
+  {
+    "category": "Administration",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/admin/picto/success.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-blocs.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-box.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-browser.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-building.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-calendar.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-cart.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-category.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-code.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-creditcard.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-design.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-domain.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-email.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-event.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-file.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-folder.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-gear.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-link.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-lock.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-map.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-message.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-network.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-notification.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-parameters.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-picture.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-security.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-stats.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-target.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-template.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-user.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-warning.svg"
+  },
+  {
+    "category": "Tile picto – color-1",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-1/austral-icon-world.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-blocs.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-box.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-browser.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-building.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-calendar.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-cart.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-category.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-code.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-creditcard.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-design.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-domain.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-email.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-event.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-file.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-folder.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-gear.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-link.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-lock.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-map.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-message.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-network.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-notification.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-parameters.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-picture.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-security.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-stats.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-target.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-template.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-user.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-warning.svg"
+  },
+  {
+    "category": "Tile picto – color-2",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-2/austral-icon-world.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-blocs.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-box.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-browser.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-building.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-calendar.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-cart.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-category.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-code.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-creditcard.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-design.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-domain.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-email.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-event.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-file.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-folder.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-gear.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-link.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-lock.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-map.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-message.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-network.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-notification.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-parameters.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-picture.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-security.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-stats.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-target.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-template.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-user.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-warning.svg"
+  },
+  {
+    "category": "Tile picto – color-3",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-3/austral-icon-world.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-blocs.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-box.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-browser.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-building.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-calendar.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-cart.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-category.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-code.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-creditcard.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-design.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-domain.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-email.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-event.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-file.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-folder.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-gear.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-link.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-lock.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-map.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-message.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-network.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-notification.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-parameters.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-picture.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-security.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-stats.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-target.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-template.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-user.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-warning.svg"
+  },
+  {
+    "category": "Tile picto – color-4",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-4/austral-icon-world.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-blocs.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-box.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-browser.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-building.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-calendar.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-cart.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-category.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-code.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-creditcard.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-design.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-domain.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-email.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-event.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-file.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-folder.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-gear.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-link.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-lock.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-map.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-message.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-network.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-notification.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-parameters.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-picture.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-security.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-stats.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-target.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-template.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-user.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-warning.svg"
+  },
+  {
+    "category": "Tile picto – color-5",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-5/austral-icon-world.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-blocs.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-box.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-browser.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-building.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-calendar.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-cart.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-category.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-code.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-creditcard.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-design.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-domain.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-email.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-event.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-file.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-folder.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-gear.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-link.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-lock.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-map.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-message.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-network.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-notification.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-parameters.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-picture.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-security.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-stats.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-target.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-template.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-user.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-warning.svg"
+  },
+  {
+    "category": "Tile picto – color-6",
+    "background": "dark",
+    "url": "/bundles/australdesign/images/tile-picto/color-6/austral-icon-world.svg"
+  }
+]

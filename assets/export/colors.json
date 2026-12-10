@@ -1,0 +1,1255 @@
+{
+  "base-10": {
+    "entitled": "base-10",
+    "color": "rgba(244, 244, 244, 1.00)",
+    "hexa": "#F4F4F4",
+    "css": "--base-10",
+    "sass": "$base-10"
+  },
+  "base-50": {
+    "entitled": "base-50",
+    "color": "rgba(235, 235, 235, 1.00)",
+    "hexa": "#EBEBEB",
+    "css": "--base-50",
+    "sass": "$base-50"
+  },
+  "base-100": {
+    "entitled": "base-100",
+    "color": "rgba(214, 214, 214, 1.00)",
+    "hexa": "#D6D6D6",
+    "css": "--base-100",
+    "sass": "$base-100"
+  },
+  "base-200": {
+    "entitled": "base-200",
+    "color": "rgba(189, 189, 189, 1.00)",
+    "hexa": "#BDBDBD",
+    "css": "--base-200",
+    "sass": "$base-200"
+  },
+  "base-300": {
+    "entitled": "base-300",
+    "color": "rgba(149, 149, 149, 1.00)",
+    "hexa": "#959595",
+    "css": "--base-300",
+    "sass": "$base-300"
+  },
+  "base-400": {
+    "entitled": "base-400",
+    "color": "rgba(107, 107, 107, 1.00)",
+    "hexa": "#6B6B6B",
+    "css": "--base-400",
+    "sass": "$base-400"
+  },
+  "base-500": {
+    "entitled": "base-500",
+    "color": "rgba(84, 84, 84, 1.00)",
+    "hexa": "#545454",
+    "css": "--base-500",
+    "sass": "$base-500"
+  },
+  "base-600": {
+    "entitled": "base-600",
+    "color": "rgba(65, 65, 65, 1.00)",
+    "hexa": "#414141",
+    "css": "--base-600",
+    "sass": "$base-600"
+  },
+  "base-700": {
+    "entitled": "base-700",
+    "color": "rgba(46, 46, 46, 1.00)",
+    "hexa": "#2E2E2E",
+    "css": "--base-700",
+    "sass": "$base-700"
+  },
+  "base-800": {
+    "entitled": "base-800",
+    "color": "rgba(23, 23, 23, 1.00)",
+    "hexa": "#171717",
+    "css": "--base-800",
+    "sass": "$base-800"
+  },
+  "base-900": {
+    "entitled": "base-900",
+    "color": "rgba(0, 0, 0, 1.00)",
+    "hexa": "#000000",
+    "css": "--base-900",
+    "sass": "$base-900"
+  },
+  "base-lg": {
+    "entitled": "base-lg",
+    "color": "rgba(189, 189, 189, 1.00)",
+    "hexa": "#BDBDBD",
+    "css": "--base-lg",
+    "sass": "$base-lg"
+  },
+  "base-md": {
+    "entitled": "base-md",
+    "color": "rgba(107, 107, 107, 1.00)",
+    "hexa": "#6B6B6B",
+    "css": "--base-md",
+    "sass": "$base-md"
+  },
+  "base-opacity-0": {
+    "entitled": "base-opacity-0",
+    "color": "rgba(107, 107, 107, 0.00)",
+    "hexa": "#6B6B6B",
+    "css": "--base-opacity-0",
+    "sass": "$base-opacity-0"
+  },
+  "base-opacity-lg": {
+    "entitled": "base-opacity-lg",
+    "color": "rgba(107, 107, 107, 0.25)",
+    "hexa": "#6B6B6B",
+    "css": "--base-opacity-lg",
+    "sass": "$base-opacity-lg"
+  },
+  "base-opacity-md": {
+    "entitled": "base-opacity-md",
+    "color": "rgba(107, 107, 107, 0.50)",
+    "hexa": "#6B6B6B",
+    "css": "--base-opacity-md",
+    "sass": "$base-opacity-md"
+  },
+  "base-opacity-sf": {
+    "entitled": "base-opacity-sf",
+    "color": "rgba(107, 107, 107, 0.10)",
+    "hexa": "#6B6B6B",
+    "css": "--base-opacity-sf",
+    "sass": "$base-opacity-sf"
+  },
+  "base-opacity-sg": {
+    "entitled": "base-opacity-sg",
+    "color": "rgba(107, 107, 107, 0.75)",
+    "hexa": "#6B6B6B",
+    "css": "--base-opacity-sg",
+    "sass": "$base-opacity-sg"
+  },
+  "base-sg": {
+    "entitled": "base-sg",
+    "color": "rgba(84, 84, 84, 1.00)",
+    "hexa": "#545454",
+    "css": "--base-sg",
+    "sass": "$base-sg"
+  },
+  "color-1-10": {
+    "entitled": "color-1-10",
+    "color": "rgba(242, 242, 242, 1.00)",
+    "hexa": "#F2F2F2",
+    "css": "--color-1-10",
+    "sass": "$color-1-10"
+  },
+  "color-1-50": {
+    "entitled": "color-1-50",
+    "color": "rgba(230, 230, 230, 1.00)",
+    "hexa": "#E6E6E6",
+    "css": "--color-1-50",
+    "sass": "$color-1-50"
+  },
+  "color-1-100": {
+    "entitled": "color-1-100",
+    "color": "rgba(204, 204, 204, 1.00)",
+    "hexa": "#CCCCCC",
+    "css": "--color-1-100",
+    "sass": "$color-1-100"
+  },
+  "color-1-200": {
+    "entitled": "color-1-200",
+    "color": "rgba(179, 179, 179, 1.00)",
+    "hexa": "#B3B3B3",
+    "css": "--color-1-200",
+    "sass": "$color-1-200"
+  },
+  "color-1-300": {
+    "entitled": "color-1-300",
+    "color": "rgba(153, 153, 153, 1.00)",
+    "hexa": "#999999",
+    "css": "--color-1-300",
+    "sass": "$color-1-300"
+  },
+  "color-1-400": {
+    "entitled": "color-1-400",
+    "color": "rgba(128, 128, 128, 1.00)",
+    "hexa": "#808080",
+    "css": "--color-1-400",
+    "sass": "$color-1-400"
+  },
+  "color-1-500": {
+    "entitled": "color-1-500",
+    "color": "rgba(102, 102, 102, 1.00)",
+    "hexa": "#666666",
+    "css": "--color-1-500",
+    "sass": "$color-1-500"
+  },
+  "color-1-600": {
+    "entitled": "color-1-600",
+    "color": "rgba(77, 77, 77, 1.00)",
+    "hexa": "#4D4D4D",
+    "css": "--color-1-600",
+    "sass": "$color-1-600"
+  },
+  "color-1-700": {
+    "entitled": "color-1-700",
+    "color": "rgba(46, 46, 46, 1.00)",
+    "hexa": "#2E2E2E",
+    "css": "--color-1-700",
+    "sass": "$color-1-700"
+  },
+  "color-1-800": {
+    "entitled": "color-1-800",
+    "color": "rgba(26, 26, 26, 1.00)",
+    "hexa": "#1A1A1A",
+    "css": "--color-1-800",
+    "sass": "$color-1-800"
+  },
+  "color-1-900": {
+    "entitled": "color-1-900",
+    "color": "rgba(0, 0, 0, 1.00)",
+    "hexa": "#000000",
+    "css": "--color-1-900",
+    "sass": "$color-1-900"
+  },
+  "color-1-lg": {
+    "entitled": "color-1-lg",
+    "color": "rgba(204, 204, 204, 1.00)",
+    "hexa": "#CCCCCC",
+    "css": "--color-1-lg",
+    "sass": "$color-1-lg"
+  },
+  "color-1-md": {
+    "entitled": "color-1-md",
+    "color": "rgba(77, 77, 77, 1.00)",
+    "hexa": "#4D4D4D",
+    "css": "--color-1-md",
+    "sass": "$color-1-md"
+  },
+  "color-1-opacity-0": {
+    "entitled": "color-1-opacity-0",
+    "color": "rgba(0, 0, 0, 0.00)",
+    "hexa": "#000000",
+    "css": "--color-1-opacity-0",
+    "sass": "$color-1-opacity-0"
+  },
+  "color-1-opacity-lg": {
+    "entitled": "color-1-opacity-lg",
+    "color": "rgba(0, 0, 0, 0.25)",
+    "hexa": "#000000",
+    "css": "--color-1-opacity-lg",
+    "sass": "$color-1-opacity-lg"
+  },
+  "color-1-opacity-md": {
+    "entitled": "color-1-opacity-md",
+    "color": "rgba(0, 0, 0, 0.50)",
+    "hexa": "#000000",
+    "css": "--color-1-opacity-md",
+    "sass": "$color-1-opacity-md"
+  },
+  "color-1-opacity-sf": {
+    "entitled": "color-1-opacity-sf",
+    "color": "rgba(0, 0, 0, 0.10)",
+    "hexa": "#000000",
+    "css": "--color-1-opacity-sf",
+    "sass": "$color-1-opacity-sf"
+  },
+  "color-1-opacity-sg": {
+    "entitled": "color-1-opacity-sg",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "hexa": "#000000",
+    "css": "--color-1-opacity-sg",
+    "sass": "$color-1-opacity-sg"
+  },
+  "color-1-sg": {
+    "entitled": "color-1-sg",
+    "color": "rgba(0, 0, 0, 1.00)",
+    "hexa": "#000000",
+    "css": "--color-1-sg",
+    "sass": "$color-1-sg"
+  },
+  "color-2-10": {
+    "entitled": "color-2-10",
+    "color": "rgba(233, 237, 243, 1.00)",
+    "hexa": "#E9EDF3",
+    "css": "--color-2-10",
+    "sass": "$color-2-10"
+  },
+  "color-2-50": {
+    "entitled": "color-2-50",
+    "color": "rgba(222, 228, 236, 1.00)",
+    "hexa": "#DEE4EC",
+    "css": "--color-2-50",
+    "sass": "$color-2-50"
+  },
+  "color-2-100": {
+    "entitled": "color-2-100",
+    "color": "rgba(212, 219, 230, 1.00)",
+    "hexa": "#D4DBE6",
+    "css": "--color-2-100",
+    "sass": "$color-2-100"
+  },
+  "color-2-200": {
+    "entitled": "color-2-200",
+    "color": "rgba(184, 196, 213, 1.00)",
+    "hexa": "#B8C4D5",
+    "css": "--color-2-200",
+    "sass": "$color-2-200"
+  },
+  "color-2-300": {
+    "entitled": "color-2-300",
+    "color": "rgba(155, 173, 197, 1.00)",
+    "hexa": "#9BADC5",
+    "css": "--color-2-300",
+    "sass": "$color-2-300"
+  },
+  "color-2-400": {
+    "entitled": "color-2-400",
+    "color": "rgba(67, 108, 168, 1.00)",
+    "hexa": "#436CA8",
+    "css": "--color-2-400",
+    "sass": "$color-2-400"
+  },
+  "color-2-500": {
+    "entitled": "color-2-500",
+    "color": "rgba(38, 75, 128, 1.00)",
+    "hexa": "#264B80",
+    "css": "--color-2-500",
+    "sass": "$color-2-500"
+  },
+  "color-2-600": {
+    "entitled": "color-2-600",
+    "color": "rgba(31, 63, 108, 1.00)",
+    "hexa": "#1F3F6C",
+    "css": "--color-2-600",
+    "sass": "$color-2-600"
+  },
+  "color-2-700": {
+    "entitled": "color-2-700",
+    "color": "rgba(25, 51, 88, 1.00)",
+    "hexa": "#193358",
+    "css": "--color-2-700",
+    "sass": "$color-2-700"
+  },
+  "color-2-800": {
+    "entitled": "color-2-800",
+    "color": "rgba(18, 38, 68, 1.00)",
+    "hexa": "#122644",
+    "css": "--color-2-800",
+    "sass": "$color-2-800"
+  },
+  "color-2-900": {
+    "entitled": "color-2-900",
+    "color": "rgba(12, 26, 48, 1.00)",
+    "hexa": "#0C1A30",
+    "css": "--color-2-900",
+    "sass": "$color-2-900"
+  },
+  "color-2-lg": {
+    "entitled": "color-2-lg",
+    "color": "rgba(212, 219, 230, 1.00)",
+    "hexa": "#D4DBE6",
+    "css": "--color-2-lg",
+    "sass": "$color-2-lg"
+  },
+  "color-2-md": {
+    "entitled": "color-2-md",
+    "color": "rgba(67, 108, 168, 1.00)",
+    "hexa": "#436CA8",
+    "css": "--color-2-md",
+    "sass": "$color-2-md"
+  },
+  "color-2-opacity-0": {
+    "entitled": "color-2-opacity-0",
+    "color": "rgba(67, 108, 168, 0.00)",
+    "hexa": "#436CA8",
+    "css": "--color-2-opacity-0",
+    "sass": "$color-2-opacity-0"
+  },
+  "color-2-opacity-lg": {
+    "entitled": "color-2-opacity-lg",
+    "color": "rgba(67, 108, 168, 0.25)",
+    "hexa": "#436CA8",
+    "css": "--color-2-opacity-lg",
+    "sass": "$color-2-opacity-lg"
+  },
+  "color-2-opacity-md": {
+    "entitled": "color-2-opacity-md",
+    "color": "rgba(67, 108, 168, 0.50)",
+    "hexa": "#436CA8",
+    "css": "--color-2-opacity-md",
+    "sass": "$color-2-opacity-md"
+  },
+  "color-2-opacity-sf": {
+    "entitled": "color-2-opacity-sf",
+    "color": "rgba(67, 108, 168, 0.10)",
+    "hexa": "#436CA8",
+    "css": "--color-2-opacity-sf",
+    "sass": "$color-2-opacity-sf"
+  },
+  "color-2-opacity-sg": {
+    "entitled": "color-2-opacity-sg",
+    "color": "rgba(67, 108, 168, 0.75)",
+    "hexa": "#436CA8",
+    "css": "--color-2-opacity-sg",
+    "sass": "$color-2-opacity-sg"
+  },
+  "color-2-sg": {
+    "entitled": "color-2-sg",
+    "color": "rgba(31, 63, 108, 1.00)",
+    "hexa": "#1F3F6C",
+    "css": "--color-2-sg",
+    "sass": "$color-2-sg"
+  },
+  "color-3-10": {
+    "entitled": "color-3-10",
+    "color": "rgba(210, 245, 206, 1.00)",
+    "hexa": "#D2F5CE",
+    "css": "--color-3-10",
+    "sass": "$color-3-10"
+  },
+  "color-3-50": {
+    "entitled": "color-3-50",
+    "color": "rgba(200, 240, 200, 1.00)",
+    "hexa": "#C8F0C8",
+    "css": "--color-3-50",
+    "sass": "$color-3-50"
+  },
+  "color-3-100": {
+    "entitled": "color-3-100",
+    "color": "rgba(190, 236, 193, 1.00)",
+    "hexa": "#BEECC1",
+    "css": "--color-3-100",
+    "sass": "$color-3-100"
+  },
+  "color-3-200": {
+    "entitled": "color-3-200",
+    "color": "rgba(148, 225, 161, 1.00)",
+    "hexa": "#94E1A1",
+    "css": "--color-3-200",
+    "sass": "$color-3-200"
+  },
+  "color-3-300": {
+    "entitled": "color-3-300",
+    "color": "rgba(107, 214, 129, 1.00)",
+    "hexa": "#6BD681",
+    "css": "--color-3-300",
+    "sass": "$color-3-300"
+  },
+  "color-3-400": {
+    "entitled": "color-3-400",
+    "color": "rgba(26, 184, 78, 1.00)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-400",
+    "sass": "$color-3-400"
+  },
+  "color-3-500": {
+    "entitled": "color-3-500",
+    "color": "rgba(0, 153, 64, 1.00)",
+    "hexa": "#009940",
+    "css": "--color-3-500",
+    "sass": "$color-3-500"
+  },
+  "color-3-600": {
+    "entitled": "color-3-600",
+    "color": "rgba(0, 127, 53, 1.00)",
+    "hexa": "#007F35",
+    "css": "--color-3-600",
+    "sass": "$color-3-600"
+  },
+  "color-3-700": {
+    "entitled": "color-3-700",
+    "color": "rgba(0, 103, 43, 1.00)",
+    "hexa": "#00672B",
+    "css": "--color-3-700",
+    "sass": "$color-3-700"
+  },
+  "color-3-800": {
+    "entitled": "color-3-800",
+    "color": "rgba(0, 76, 32, 1.00)",
+    "hexa": "#004C20",
+    "css": "--color-3-800",
+    "sass": "$color-3-800"
+  },
+  "color-3-900": {
+    "entitled": "color-3-900",
+    "color": "rgba(0, 52, 22, 1.00)",
+    "hexa": "#003416",
+    "css": "--color-3-900",
+    "sass": "$color-3-900"
+  },
+  "color-3-lg": {
+    "entitled": "color-3-lg",
+    "color": "rgba(190, 236, 193, 1.00)",
+    "hexa": "#BEECC1",
+    "css": "--color-3-lg",
+    "sass": "$color-3-lg"
+  },
+  "color-3-md": {
+    "entitled": "color-3-md",
+    "color": "rgba(26, 184, 78, 1.00)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-md",
+    "sass": "$color-3-md"
+  },
+  "color-3-opacity-0": {
+    "entitled": "color-3-opacity-0",
+    "color": "rgba(26, 184, 78, 0.00)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-opacity-0",
+    "sass": "$color-3-opacity-0"
+  },
+  "color-3-opacity-lg": {
+    "entitled": "color-3-opacity-lg",
+    "color": "rgba(26, 184, 78, 0.25)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-opacity-lg",
+    "sass": "$color-3-opacity-lg"
+  },
+  "color-3-opacity-md": {
+    "entitled": "color-3-opacity-md",
+    "color": "rgba(26, 184, 78, 0.50)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-opacity-md",
+    "sass": "$color-3-opacity-md"
+  },
+  "color-3-opacity-sf": {
+    "entitled": "color-3-opacity-sf",
+    "color": "rgba(26, 184, 78, 0.10)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-opacity-sf",
+    "sass": "$color-3-opacity-sf"
+  },
+  "color-3-opacity-sg": {
+    "entitled": "color-3-opacity-sg",
+    "color": "rgba(26, 184, 78, 0.75)",
+    "hexa": "#1AB84E",
+    "css": "--color-3-opacity-sg",
+    "sass": "$color-3-opacity-sg"
+  },
+  "color-3-sg": {
+    "entitled": "color-3-sg",
+    "color": "rgba(0, 127, 53, 1.00)",
+    "hexa": "#007F35",
+    "css": "--color-3-sg",
+    "sass": "$color-3-sg"
+  },
+  "color-4-10": {
+    "entitled": "color-4-10",
+    "color": "rgba(255, 249, 191, 1.00)",
+    "hexa": "#FFF9BF",
+    "css": "--color-4-10",
+    "sass": "$color-4-10"
+  },
+  "color-4-50": {
+    "entitled": "color-4-50",
+    "color": "rgba(254, 244, 168, 1.00)",
+    "hexa": "#FEF4A8",
+    "css": "--color-4-50",
+    "sass": "$color-4-50"
+  },
+  "color-4-100": {
+    "entitled": "color-4-100",
+    "color": "rgba(252, 238, 146, 1.00)",
+    "hexa": "#FCEE92",
+    "css": "--color-4-100",
+    "sass": "$color-4-100"
+  },
+  "color-4-200": {
+    "entitled": "color-4-200",
+    "color": "rgba(251, 230, 126, 1.00)",
+    "hexa": "#FBE67E",
+    "css": "--color-4-200",
+    "sass": "$color-4-200"
+  },
+  "color-4-300": {
+    "entitled": "color-4-300",
+    "color": "rgba(250, 221, 105, 1.00)",
+    "hexa": "#FADD69",
+    "css": "--color-4-300",
+    "sass": "$color-4-300"
+  },
+  "color-4-400": {
+    "entitled": "color-4-400",
+    "color": "rgba(240, 176, 0, 1.00)",
+    "hexa": "#F0B000",
+    "css": "--color-4-400",
+    "sass": "$color-4-400"
+  },
+  "color-4-500": {
+    "entitled": "color-4-500",
+    "color": "rgba(224, 123, 0, 1.00)",
+    "hexa": "#E07B00",
+    "css": "--color-4-500",
+    "sass": "$color-4-500"
+  },
+  "color-4-600": {
+    "entitled": "color-4-600",
+    "color": "rgba(186, 102, 0, 1.00)",
+    "hexa": "#BA6600",
+    "css": "--color-4-600",
+    "sass": "$color-4-600"
+  },
+  "color-4-700": {
+    "entitled": "color-4-700",
+    "color": "rgba(150, 82, 0, 1.00)",
+    "hexa": "#965200",
+    "css": "--color-4-700",
+    "sass": "$color-4-700"
+  },
+  "color-4-800": {
+    "entitled": "color-4-800",
+    "color": "rgba(112, 62, 0, 1.00)",
+    "hexa": "#703E00",
+    "css": "--color-4-800",
+    "sass": "$color-4-800"
+  },
+  "color-4-900": {
+    "entitled": "color-4-900",
+    "color": "rgba(76, 42, 0, 1.00)",
+    "hexa": "#4C2A00",
+    "css": "--color-4-900",
+    "sass": "$color-4-900"
+  },
+  "color-4-lg": {
+    "entitled": "color-4-lg",
+    "color": "rgba(252, 238, 146, 1.00)",
+    "hexa": "#FCEE92",
+    "css": "--color-4-lg",
+    "sass": "$color-4-lg"
+  },
+  "color-4-md": {
+    "entitled": "color-4-md",
+    "color": "rgba(240, 176, 0, 1.00)",
+    "hexa": "#F0B000",
+    "css": "--color-4-md",
+    "sass": "$color-4-md"
+  },
+  "color-4-opacity-0": {
+    "entitled": "color-4-opacity-0",
+    "color": "rgba(240, 176, 0, 0.00)",
+    "hexa": "#F0B000",
+    "css": "--color-4-opacity-0",
+    "sass": "$color-4-opacity-0"
+  },
+  "color-4-opacity-lg": {
+    "entitled": "color-4-opacity-lg",
+    "color": "rgba(240, 176, 0, 0.25)",
+    "hexa": "#F0B000",
+    "css": "--color-4-opacity-lg",
+    "sass": "$color-4-opacity-lg"
+  },
+  "color-4-opacity-md": {
+    "entitled": "color-4-opacity-md",
+    "color": "rgba(240, 176, 0, 0.50)",
+    "hexa": "#F0B000",
+    "css": "--color-4-opacity-md",
+    "sass": "$color-4-opacity-md"
+  },
+  "color-4-opacity-sf": {
+    "entitled": "color-4-opacity-sf",
+    "color": "rgba(240, 176, 0, 0.10)",
+    "hexa": "#F0B000",
+    "css": "--color-4-opacity-sf",
+    "sass": "$color-4-opacity-sf"
+  },
+  "color-4-opacity-sg": {
+    "entitled": "color-4-opacity-sg",
+    "color": "rgba(240, 176, 0, 0.75)",
+    "hexa": "#F0B000",
+    "css": "--color-4-opacity-sg",
+    "sass": "$color-4-opacity-sg"
+  },
+  "color-4-sg": {
+    "entitled": "color-4-sg",
+    "color": "rgba(186, 102, 0, 1.00)",
+    "hexa": "#BA6600",
+    "css": "--color-4-sg",
+    "sass": "$color-4-sg"
+  },
+  "color-5-10": {
+    "entitled": "color-5-10",
+    "color": "rgba(252, 227, 228, 1.00)",
+    "hexa": "#FCE3E4",
+    "css": "--color-5-10",
+    "sass": "$color-5-10"
+  },
+  "color-5-50": {
+    "entitled": "color-5-50",
+    "color": "rgba(251, 221, 222, 1.00)",
+    "hexa": "#FBDDDE",
+    "css": "--color-5-50",
+    "sass": "$color-5-50"
+  },
+  "color-5-100": {
+    "entitled": "color-5-100",
+    "color": "rgba(250, 215, 215, 1.00)",
+    "hexa": "#FAD7D7",
+    "css": "--color-5-100",
+    "sass": "$color-5-100"
+  },
+  "color-5-200": {
+    "entitled": "color-5-200",
+    "color": "rgba(248, 188, 187, 1.00)",
+    "hexa": "#F8BCBB",
+    "css": "--color-5-200",
+    "sass": "$color-5-200"
+  },
+  "color-5-300": {
+    "entitled": "color-5-300",
+    "color": "rgba(245, 162, 159, 1.00)",
+    "hexa": "#F5A29F",
+    "css": "--color-5-300",
+    "sass": "$color-5-300"
+  },
+  "color-5-400": {
+    "entitled": "color-5-400",
+    "color": "rgba(230, 58, 46, 1.00)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-400",
+    "sass": "$color-5-400"
+  },
+  "color-5-500": {
+    "entitled": "color-5-500",
+    "color": "rgba(191, 36, 19, 1.00)",
+    "hexa": "#BF2413",
+    "css": "--color-5-500",
+    "sass": "$color-5-500"
+  },
+  "color-5-600": {
+    "entitled": "color-5-600",
+    "color": "rgba(159, 30, 16, 1.00)",
+    "hexa": "#9F1E10",
+    "css": "--color-5-600",
+    "sass": "$color-5-600"
+  },
+  "color-5-700": {
+    "entitled": "color-5-700",
+    "color": "rgba(128, 24, 13, 1.00)",
+    "hexa": "#80180D",
+    "css": "--color-5-700",
+    "sass": "$color-5-700"
+  },
+  "color-5-800": {
+    "entitled": "color-5-800",
+    "color": "rgba(96, 18, 10, 1.00)",
+    "hexa": "#60120A",
+    "css": "--color-5-800",
+    "sass": "$color-5-800"
+  },
+  "color-5-900": {
+    "entitled": "color-5-900",
+    "color": "rgba(65, 12, 6, 1.00)",
+    "hexa": "#410C06",
+    "css": "--color-5-900",
+    "sass": "$color-5-900"
+  },
+  "color-5-lg": {
+    "entitled": "color-5-lg",
+    "color": "rgba(250, 215, 215, 1.00)",
+    "hexa": "#FAD7D7",
+    "css": "--color-5-lg",
+    "sass": "$color-5-lg"
+  },
+  "color-5-md": {
+    "entitled": "color-5-md",
+    "color": "rgba(230, 58, 46, 1.00)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-md",
+    "sass": "$color-5-md"
+  },
+  "color-5-opacity-0": {
+    "entitled": "color-5-opacity-0",
+    "color": "rgba(230, 58, 46, 0.00)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-opacity-0",
+    "sass": "$color-5-opacity-0"
+  },
+  "color-5-opacity-lg": {
+    "entitled": "color-5-opacity-lg",
+    "color": "rgba(230, 58, 46, 0.25)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-opacity-lg",
+    "sass": "$color-5-opacity-lg"
+  },
+  "color-5-opacity-md": {
+    "entitled": "color-5-opacity-md",
+    "color": "rgba(230, 58, 46, 0.50)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-opacity-md",
+    "sass": "$color-5-opacity-md"
+  },
+  "color-5-opacity-sf": {
+    "entitled": "color-5-opacity-sf",
+    "color": "rgba(230, 58, 46, 0.10)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-opacity-sf",
+    "sass": "$color-5-opacity-sf"
+  },
+  "color-5-opacity-sg": {
+    "entitled": "color-5-opacity-sg",
+    "color": "rgba(230, 58, 46, 0.75)",
+    "hexa": "#E63A2E",
+    "css": "--color-5-opacity-sg",
+    "sass": "$color-5-opacity-sg"
+  },
+  "color-5-sg": {
+    "entitled": "color-5-sg",
+    "color": "rgba(159, 30, 16, 1.00)",
+    "hexa": "#9F1E10",
+    "css": "--color-5-sg",
+    "sass": "$color-5-sg"
+  },
+  "color-6-10": {
+    "entitled": "color-6-10",
+    "color": "rgba(239, 247, 255, 1.00)",
+    "hexa": "#EFF7FF",
+    "css": "--color-6-10",
+    "sass": "$color-6-10"
+  },
+  "color-6-50": {
+    "entitled": "color-6-50",
+    "color": "rgba(217, 237, 250, 1.00)",
+    "hexa": "#D9EDFA",
+    "css": "--color-6-50",
+    "sass": "$color-6-50"
+  },
+  "color-6-100": {
+    "entitled": "color-6-100",
+    "color": "rgba(190, 222, 250, 1.00)",
+    "hexa": "#BEDEFA",
+    "css": "--color-6-100",
+    "sass": "$color-6-100"
+  },
+  "color-6-200": {
+    "entitled": "color-6-200",
+    "color": "rgba(162, 206, 248, 1.00)",
+    "hexa": "#A2CEF8",
+    "css": "--color-6-200",
+    "sass": "$color-6-200"
+  },
+  "color-6-300": {
+    "entitled": "color-6-300",
+    "color": "rgba(134, 190, 247, 1.00)",
+    "hexa": "#86BEF7",
+    "css": "--color-6-300",
+    "sass": "$color-6-300"
+  },
+  "color-6-400": {
+    "entitled": "color-6-400",
+    "color": "rgba(5, 105, 245, 1.00)",
+    "hexa": "#0569F5",
+    "css": "--color-6-400",
+    "sass": "$color-6-400"
+  },
+  "color-6-500": {
+    "entitled": "color-6-500",
+    "color": "rgba(0, 51, 204, 1.00)",
+    "hexa": "#0033CC",
+    "css": "--color-6-500",
+    "sass": "$color-6-500"
+  },
+  "color-6-600": {
+    "entitled": "color-6-600",
+    "color": "rgba(0, 42, 169, 1.00)",
+    "hexa": "#002AA9",
+    "css": "--color-6-600",
+    "sass": "$color-6-600"
+  },
+  "color-6-700": {
+    "entitled": "color-6-700",
+    "color": "rgba(0, 34, 137, 1.00)",
+    "hexa": "#002289",
+    "css": "--color-6-700",
+    "sass": "$color-6-700"
+  },
+  "color-6-800": {
+    "entitled": "color-6-800",
+    "color": "rgba(0, 26, 102, 1.00)",
+    "hexa": "#001A66",
+    "css": "--color-6-800",
+    "sass": "$color-6-800"
+  },
+  "color-6-900": {
+    "entitled": "color-6-900",
+    "color": "rgba(0, 17, 69, 1.00)",
+    "hexa": "#001145",
+    "css": "--color-6-900",
+    "sass": "$color-6-900"
+  },
+  "color-6-lg": {
+    "entitled": "color-6-lg",
+    "color": "rgba(190, 222, 250, 1.00)",
+    "hexa": "#BEDEFA",
+    "css": "--color-6-lg",
+    "sass": "$color-6-lg"
+  },
+  "color-6-md": {
+    "entitled": "color-6-md",
+    "color": "rgba(5, 105, 245, 1.00)",
+    "hexa": "#0569F5",
+    "css": "--color-6-md",
+    "sass": "$color-6-md"
+  },
+  "color-6-opacity-0": {
+    "entitled": "color-6-opacity-0",
+    "color": "rgba(5, 105, 245, 0.00)",
+    "hexa": "#0569F5",
+    "css": "--color-6-opacity-0",
+    "sass": "$color-6-opacity-0"
+  },
+  "color-6-opacity-lg": {
+    "entitled": "color-6-opacity-lg",
+    "color": "rgba(5, 105, 245, 0.25)",
+    "hexa": "#0569F5",
+    "css": "--color-6-opacity-lg",
+    "sass": "$color-6-opacity-lg"
+  },
+  "color-6-opacity-md": {
+    "entitled": "color-6-opacity-md",
+    "color": "rgba(5, 105, 245, 0.50)",
+    "hexa": "#0569F5",
+    "css": "--color-6-opacity-md",
+    "sass": "$color-6-opacity-md"
+  },
+  "color-6-opacity-sf": {
+    "entitled": "color-6-opacity-sf",
+    "color": "rgba(5, 105, 245, 0.10)",
+    "hexa": "#0569F5",
+    "css": "--color-6-opacity-sf",
+    "sass": "$color-6-opacity-sf"
+  },
+  "color-6-opacity-sg": {
+    "entitled": "color-6-opacity-sg",
+    "color": "rgba(5, 105, 245, 0.75)",
+    "hexa": "#0569F5",
+    "css": "--color-6-opacity-sg",
+    "sass": "$color-6-opacity-sg"
+  },
+  "color-6-sg": {
+    "entitled": "color-6-sg",
+    "color": "rgba(0, 42, 169, 1.00)",
+    "hexa": "#002AA9",
+    "css": "--color-6-sg",
+    "sass": "$color-6-sg"
+  },
+  "color-7-10": {
+    "entitled": "color-7-10",
+    "color": "rgba(249, 242, 255, 1.00)",
+    "hexa": "#F9F2FF",
+    "css": "--color-7-10",
+    "sass": "$color-7-10"
+  },
+  "color-7-50": {
+    "entitled": "color-7-50",
+    "color": "rgba(235, 219, 255, 1.00)",
+    "hexa": "#EBDBFF",
+    "css": "--color-7-50",
+    "sass": "$color-7-50"
+  },
+  "color-7-100": {
+    "entitled": "color-7-100",
+    "color": "rgba(222, 192, 252, 1.00)",
+    "hexa": "#DEC0FC",
+    "css": "--color-7-100",
+    "sass": "$color-7-100"
+  },
+  "color-7-200": {
+    "entitled": "color-7-200",
+    "color": "rgba(208, 162, 247, 1.00)",
+    "hexa": "#D0A2F7",
+    "css": "--color-7-200",
+    "sass": "$color-7-200"
+  },
+  "color-7-300": {
+    "entitled": "color-7-300",
+    "color": "rgba(194, 131, 242, 1.00)",
+    "hexa": "#C283F2",
+    "css": "--color-7-300",
+    "sass": "$color-7-300"
+  },
+  "color-7-400": {
+    "entitled": "color-7-400",
+    "color": "rgba(139, 22, 217, 1.00)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-400",
+    "sass": "$color-7-400"
+  },
+  "color-7-500": {
+    "entitled": "color-7-500",
+    "color": "rgba(85, 0, 128, 1.00)",
+    "hexa": "#550080",
+    "css": "--color-7-500",
+    "sass": "$color-7-500"
+  },
+  "color-7-600": {
+    "entitled": "color-7-600",
+    "color": "rgba(71, 0, 106, 1.00)",
+    "hexa": "#47006A",
+    "css": "--color-7-600",
+    "sass": "$color-7-600"
+  },
+  "color-7-700": {
+    "entitled": "color-7-700",
+    "color": "rgba(57, 0, 86, 1.00)",
+    "hexa": "#390056",
+    "css": "--color-7-700",
+    "sass": "$color-7-700"
+  },
+  "color-7-800": {
+    "entitled": "color-7-800",
+    "color": "rgba(42, 0, 64, 1.00)",
+    "hexa": "#2A0040",
+    "css": "--color-7-800",
+    "sass": "$color-7-800"
+  },
+  "color-7-900": {
+    "entitled": "color-7-900",
+    "color": "rgba(29, 0, 44, 1.00)",
+    "hexa": "#1D002C",
+    "css": "--color-7-900",
+    "sass": "$color-7-900"
+  },
+  "color-7-lg": {
+    "entitled": "color-7-lg",
+    "color": "rgba(222, 192, 252, 1.00)",
+    "hexa": "#DEC0FC",
+    "css": "--color-7-lg",
+    "sass": "$color-7-lg"
+  },
+  "color-7-md": {
+    "entitled": "color-7-md",
+    "color": "rgba(139, 22, 217, 1.00)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-md",
+    "sass": "$color-7-md"
+  },
+  "color-7-opacity-0": {
+    "entitled": "color-7-opacity-0",
+    "color": "rgba(139, 22, 217, 0.00)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-opacity-0",
+    "sass": "$color-7-opacity-0"
+  },
+  "color-7-opacity-lg": {
+    "entitled": "color-7-opacity-lg",
+    "color": "rgba(139, 22, 217, 0.25)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-opacity-lg",
+    "sass": "$color-7-opacity-lg"
+  },
+  "color-7-opacity-md": {
+    "entitled": "color-7-opacity-md",
+    "color": "rgba(139, 22, 217, 0.50)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-opacity-md",
+    "sass": "$color-7-opacity-md"
+  },
+  "color-7-opacity-sf": {
+    "entitled": "color-7-opacity-sf",
+    "color": "rgba(139, 22, 217, 0.10)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-opacity-sf",
+    "sass": "$color-7-opacity-sf"
+  },
+  "color-7-opacity-sg": {
+    "entitled": "color-7-opacity-sg",
+    "color": "rgba(139, 22, 217, 0.75)",
+    "hexa": "#8B16D9",
+    "css": "--color-7-opacity-sg",
+    "sass": "$color-7-opacity-sg"
+  },
+  "color-7-sg": {
+    "entitled": "color-7-sg",
+    "color": "rgba(71, 0, 106, 1.00)",
+    "hexa": "#47006A",
+    "css": "--color-7-sg",
+    "sass": "$color-7-sg"
+  },
+  "neutral-dark": {
+    "entitled": "neutral-dark",
+    "color": "rgba(0, 0, 0, 1.00)",
+    "hexa": "#000000",
+    "css": "--neutral-dark",
+    "sass": "$neutral-dark"
+  },
+  "neutral-light": {
+    "entitled": "neutral-light",
+    "color": "rgba(255, 255, 255, 1.00)",
+    "hexa": "#FFFFFF",
+    "css": "--neutral-light",
+    "sass": "$neutral-light"
+  },
+  "others-info-error-lg": {
+    "entitled": "others-info-error-lg",
+    "color": "rgba(252, 227, 228, 1.00)",
+    "hexa": "#FCE3E4",
+    "css": "--others-info-error-lg",
+    "sass": "$others-info-error-lg"
+  },
+  "others-info-error-md": {
+    "entitled": "others-info-error-md",
+    "color": "rgba(230, 58, 46, 1.00)",
+    "hexa": "#E63A2E",
+    "css": "--others-info-error-md",
+    "sass": "$others-info-error-md"
+  },
+  "others-info-error-sg": {
+    "entitled": "others-info-error-sg",
+    "color": "rgba(191, 36, 19, 1.00)",
+    "hexa": "#BF2413",
+    "css": "--others-info-error-sg",
+    "sass": "$others-info-error-sg"
+  },
+  "others-info-highlight-lg": {
+    "entitled": "others-info-highlight-lg",
+    "color": "rgba(235, 219, 255, 1.00)",
+    "hexa": "#EBDBFF",
+    "css": "--others-info-highlight-lg",
+    "sass": "$others-info-highlight-lg"
+  },
+  "others-info-highlight-md": {
+    "entitled": "others-info-highlight-md",
+    "color": "rgba(139, 22, 217, 1.00)",
+    "hexa": "#8B16D9",
+    "css": "--others-info-highlight-md",
+    "sass": "$others-info-highlight-md"
+  },
+  "others-info-highlight-sg": {
+    "entitled": "others-info-highlight-sg",
+    "color": "rgba(85, 0, 128, 1.00)",
+    "hexa": "#550080",
+    "css": "--others-info-highlight-sg",
+    "sass": "$others-info-highlight-sg"
+  },
+  "others-info-info-lg": {
+    "entitled": "others-info-info-lg",
+    "color": "rgba(217, 237, 250, 1.00)",
+    "hexa": "#D9EDFA",
+    "css": "--others-info-info-lg",
+    "sass": "$others-info-info-lg"
+  },
+  "others-info-info-md": {
+    "entitled": "others-info-info-md",
+    "color": "rgba(5, 105, 245, 1.00)",
+    "hexa": "#0569F5",
+    "css": "--others-info-info-md",
+    "sass": "$others-info-info-md"
+  },
+  "others-info-info-sg": {
+    "entitled": "others-info-info-sg",
+    "color": "rgba(0, 51, 204, 1.00)",
+    "hexa": "#0033CC",
+    "css": "--others-info-info-sg",
+    "sass": "$others-info-info-sg"
+  },
+  "others-info-succes-lg": {
+    "entitled": "others-info-succes-lg",
+    "color": "rgba(210, 245, 206, 1.00)",
+    "hexa": "#D2F5CE",
+    "css": "--others-info-succes-lg",
+    "sass": "$others-info-succes-lg"
+  },
+  "others-info-succes-md": {
+    "entitled": "others-info-succes-md",
+    "color": "rgba(26, 184, 78, 1.00)",
+    "hexa": "#1AB84E",
+    "css": "--others-info-succes-md",
+    "sass": "$others-info-succes-md"
+  },
+  "others-info-succes-sg": {
+    "entitled": "others-info-succes-sg",
+    "color": "rgba(0, 153, 64, 1.00)",
+    "hexa": "#009940",
+    "css": "--others-info-succes-sg",
+    "sass": "$others-info-succes-sg"
+  },
+  "others-info-warning-lg": {
+    "entitled": "others-info-warning-lg",
+    "color": "rgba(255, 249, 191, 1.00)",
+    "hexa": "#FFF9BF",
+    "css": "--others-info-warning-lg",
+    "sass": "$others-info-warning-lg"
+  },
+  "others-info-warning-md": {
+    "entitled": "others-info-warning-md",
+    "color": "rgba(240, 176, 0, 1.00)",
+    "hexa": "#F0B000",
+    "css": "--others-info-warning-md",
+    "sass": "$others-info-warning-md"
+  },
+  "others-info-warning-sg": {
+    "entitled": "others-info-warning-sg",
+    "color": "rgba(224, 123, 0, 1.00)",
+    "hexa": "#E07B00",
+    "css": "--others-info-warning-sg",
+    "sass": "$others-info-warning-sg"
+  },
+  "others-neutral-dark-opacity-0": {
+    "entitled": "others-neutral-dark-opacity-0",
+    "color": "rgba(0, 0, 0, 0.00)",
+    "hexa": "#000000",
+    "css": "--others-neutral-dark-opacity-0",
+    "sass": "$others-neutral-dark-opacity-0"
+  },
+  "others-neutral-dark-opacity-lg": {
+    "entitled": "others-neutral-dark-opacity-lg",
+    "color": "rgba(0, 0, 0, 0.25)",
+    "hexa": "#000000",
+    "css": "--others-neutral-dark-opacity-lg",
+    "sass": "$others-neutral-dark-opacity-lg"
+  },
+  "others-neutral-dark-opacity-md": {
+    "entitled": "others-neutral-dark-opacity-md",
+    "color": "rgba(0, 0, 0, 0.50)",
+    "hexa": "#000000",
+    "css": "--others-neutral-dark-opacity-md",
+    "sass": "$others-neutral-dark-opacity-md"
+  },
+  "others-neutral-dark-opacity-sf": {
+    "entitled": "others-neutral-dark-opacity-sf",
+    "color": "rgba(0, 0, 0, 0.10)",
+    "hexa": "#000000",
+    "css": "--others-neutral-dark-opacity-sf",
+    "sass": "$others-neutral-dark-opacity-sf"
+  },
+  "others-neutral-dark-opacity-sg": {
+    "entitled": "others-neutral-dark-opacity-sg",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "hexa": "#000000",
+    "css": "--others-neutral-dark-opacity-sg",
+    "sass": "$others-neutral-dark-opacity-sg"
+  },
+  "others-neutral-light-opacity-0": {
+    "entitled": "others-neutral-light-opacity-0",
+    "color": "rgba(255, 255, 255, 0.00)",
+    "hexa": "#FFFFFF",
+    "css": "--others-neutral-light-opacity-0",
+    "sass": "$others-neutral-light-opacity-0"
+  },
+  "others-neutral-light-opacity-lg": {
+    "entitled": "others-neutral-light-opacity-lg",
+    "color": "rgba(255, 255, 255, 0.25)",
+    "hexa": "#FFFFFF",
+    "css": "--others-neutral-light-opacity-lg",
+    "sass": "$others-neutral-light-opacity-lg"
+  },
+  "others-neutral-light-opacity-md": {
+    "entitled": "others-neutral-light-opacity-md",
+    "color": "rgba(255, 255, 255, 0.50)",
+    "hexa": "#FFFFFF",
+    "css": "--others-neutral-light-opacity-md",
+    "sass": "$others-neutral-light-opacity-md"
+  },
+  "others-neutral-light-opacity-sf": {
+    "entitled": "others-neutral-light-opacity-sf",
+    "color": "rgba(255, 255, 255, 0.10)",
+    "hexa": "#FFFFFF",
+    "css": "--others-neutral-light-opacity-sf",
+    "sass": "$others-neutral-light-opacity-sf"
+  },
+  "others-neutral-light-opacity-sg": {
+    "entitled": "others-neutral-light-opacity-sg",
+    "color": "rgba(255, 255, 255, 0.75)",
+    "hexa": "#FFFFFF",
+    "css": "--others-neutral-light-opacity-sg",
+    "sass": "$others-neutral-light-opacity-sg"
+  }
+}

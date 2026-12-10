@@ -1,0 +1,18 @@
+# Not sent to the Docker build: rebuilt in the image, local or secret
+/.git/
+/.github/
+/.idea/
+/.vscode/
+/node_modules/
+/public/build/
+/public/bundles/
+/var/
+/vendor/
+/.env.local
+/.env.*.local
+/.env.local.php
+/config/secrets/prod/prod.decrypt.private.php
+# Local bundles (austral-deploy/bin/composer-dev): never in the images
+/composer.dev.json
+/composer.dev.lock
+/storybook-static/

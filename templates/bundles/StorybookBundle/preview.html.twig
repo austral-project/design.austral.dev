@@ -1,0 +1,10 @@
+{% extends '@!Storybook/preview.html.twig' %}
+
+{% block previewHead %}
+  <link rel="icon" type="image/png" href="{{ asset('bundles/australdesign/images/logo.png') }}">
+  <script>
+    window.STORYBOOK = true;
+  </script>
+  {{ encore_entry_link_tags('app') }}
+  {{ encore_entry_script_tags('app') }}
+{% endblock %}

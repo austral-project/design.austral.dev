@@ -1,0 +1,21 @@
+# Texts of the demos of the Storybook (Storybook:List)
+'list.empty': Nothing to display
+'list.actions': Actions
+'list.pagination.title': Pagination
+'list.pagination.previous': Previous
+'list.pagination.next': Next
+'columns.title': Title
+'columns.status': Status
+'columns.menu': In the menu
+'columns.updated': Updated
+'choices.draft': Draft
+'choices.published': Published
+'switch.value.1': Yes
+'switch.value.0': No
+'actions.create': Add
+'actions.export': Export
+'actions.edit': Edit
+'actions.duplicate': Duplicate
+'actions.more': More actions
+'actions.preview': Preview
+'actions.delete': Delete

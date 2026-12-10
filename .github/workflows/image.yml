@@ -1,0 +1,18 @@
+name: Image
+
+on:
+  push:
+    branches: ["4.x"]
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+
+concurrency:
+  group: image-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  image:
+    uses: austral-project/.github/.github/workflows/project-image.yml@master
+    with:
+      image: australproject/design
+    secrets: inherit

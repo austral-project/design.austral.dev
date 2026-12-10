@@ -1,0 +1,16 @@
+# Services of the project, declared explicitly (no autowire / autoconfigure), like the bundles of Austral.
+parameters:
+
+services:
+
+  ##### Storybook: routes called by the stories of austral/design-bundle (config/routes/storybook.yaml)
+  app.controller.storybook:
+    class:        App\Controller\StorybookController
+    arguments:
+      $componentFactory:  '@ux.twig_component.component_factory'
+      $componentRenderer: '@ux.twig_component.component_renderer'
+      $twig:              '@twig'
+      $publicPath:        '%kernel.project_dir%/public'
+    tags:
+      - { name: controller.service_arguments }
+
