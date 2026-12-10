@@ -27,6 +27,7 @@ The settings are those of [australproject/nginx](https://github.com/austral-proj
 |----------|---------|---------|
 | `FASTCGI_PASS` | `php:9900` | PHP-FPM service, `host` or `host:port` |
 | `HTTPS` | `on` | Behind a TLS proxy (Traefik…) |
+| `X_FRAME_OPTIONS` | `SAMEORIGIN` | Set by this image (`DENY` in australproject/nginx): the stories are shown in an iframe of the same site |
 
 The home page of the Storybook is set by `/overrides/server.d/storybook.conf` (from `docker/nginx/storybook.conf` of the source repository).
 

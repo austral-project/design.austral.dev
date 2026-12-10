@@ -52,3 +52,6 @@ WORKDIR /home/www-data/website
 COPY --from=php /home/www-data/website/public ./public
 # "/" serves the index.html of the Storybook instead of the front controller of Symfony
 COPY docker/nginx/storybook.conf /overrides/server.d/storybook.conf
+# The Storybook shows the stories in an iframe of the same site (iframe.html): australproject/nginx sends
+# X-Frame-Options: DENY by default, SAMEORIGIN still refuses any other site
+ENV X_FRAME_OPTIONS=SAMEORIGIN
