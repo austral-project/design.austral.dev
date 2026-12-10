@@ -15,4 +15,6 @@ jobs:
     uses: austral-project/.github/.github/workflows/project-image.yml@master
     with:
       image: australproject/design
+      php-description: "Austral design system Storybook: PHP-FPM image rendering the Twig components."
+      nginx-description: "Austral design system Storybook: Nginx image with the static Storybook and public files."
     secrets: inherit
