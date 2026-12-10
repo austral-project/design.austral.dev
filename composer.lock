@@ -127,12 +127,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/design-bundle.git",
-                "reference": "37eae28fc2c6409bd3223bbdcc1b31c554815237"
+                "reference": "fc6fd305219a3e0db862aac4e46f5b31189e8e5f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/37eae28fc2c6409bd3223bbdcc1b31c554815237",
-                "reference": "37eae28fc2c6409bd3223bbdcc1b31c554815237",
+                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/fc6fd305219a3e0db862aac4e46f5b31189e8e5f",
+                "reference": "fc6fd305219a3e0db862aac4e46f5b31189e8e5f",
                 "shasum": ""
             },
             "require": {
@@ -194,7 +194,7 @@
                 "issues": "https://github.com/austral-project/design-bundle/issues",
                 "source": "https://github.com/austral-project/design-bundle/tree/4.x"
             },
-            "time": "2026-12-10T15:15:02+00:00"
+            "time": "2026-12-10T15:29:46+00:00"
         },
         {
             "name": "austral/tools-bundle",
