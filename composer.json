@@ -35,6 +35,10 @@
       "symfony/runtime": true
     },
     "bump-after-update": true,
+    "preferred-install": {
+      "austral/design-bundle": "source",
+      "*": "dist"
+    },
     "sort-packages": true
   },
   "autoload": {

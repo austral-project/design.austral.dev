@@ -15,9 +15,13 @@ ARG NGINX_IMAGE=australproject/nginx:1.28
 FROM ${PHP_IMAGE} AS vendor
 ENV APP_ENV=prod APP_DEBUG=0 COMPOSER_ALLOW_SUPERUSER=1
 WORKDIR /home/www-data/website
+# git: austral/design-bundle is installed from source ("preferred-install" of composer.json), its stories
+# (storybook/) being excluded from the Composer archive by its .gitattributes
+RUN apk add --no-cache git
 # Dependencies first, for the Docker cache: they change less often than the code
 COPY composer.json composer.lock symfony.lock ./
-RUN composer install --no-dev --no-scripts --no-autoloader --no-interaction --no-progress --prefer-dist
+RUN composer install --no-dev --no-scripts --no-autoloader --no-interaction --no-progress \
+  && rm -rf vendor/austral/design-bundle/.git
 COPY . .
 RUN composer dump-autoload --no-dev --classmap-authoritative \
   && php bin/console assets:install public --no-debug
@@ -26,6 +30,7 @@ RUN composer dump-autoload --no-dev --classmap-authoritative \
 # PHP and Node.js in the same stage: the Storybook framework of sensiolabs/storybook-bundle runs bin/console
 # (storybook:generate-preview), and the stories are read in vendor/austral/design-bundle.
 FROM vendor AS assets
+ENV STORYBOOK_DISABLE_TELEMETRY=1
 RUN apk add --no-cache nodejs npm
 RUN npm ci \
   && npm run build \
