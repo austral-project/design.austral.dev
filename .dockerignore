@@ -15,4 +15,5 @@
 # Local bundles (austral-deploy/bin/composer-dev): never in the images
 /composer.dev.json
 /composer.dev.lock
+/symfony.dev.lock
 /storybook-static/

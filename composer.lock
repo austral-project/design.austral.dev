@@ -127,22 +127,24 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/design-bundle.git",
-                "reference": "fc6fd305219a3e0db862aac4e46f5b31189e8e5f"
+                "reference": "6b6bd30f60ac40368127bae367a8451cf0919c3c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/fc6fd305219a3e0db862aac4e46f5b31189e8e5f",
-                "reference": "fc6fd305219a3e0db862aac4e46f5b31189e8e5f",
+                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/6b6bd30f60ac40368127bae367a8451cf0919c3c",
+                "reference": "6b6bd30f60ac40368127bae367a8451cf0919c3c",
                 "shasum": ""
             },
             "require": {
                 "austral/tools-bundle": "^4.0",
                 "php": ">=8.4 <9.0",
+                "symfony/asset": "^7.4",
                 "symfony/config": "^7.4",
                 "symfony/dependency-injection": "^7.4",
                 "symfony/form": "^7.4",
                 "symfony/http-kernel": "^7.4",
                 "symfony/options-resolver": "^7.4",
+                "symfony/service-contracts": "^3.5",
                 "symfony/translation": "^7.4",
                 "symfony/translation-contracts": "^3.5",
                 "symfony/twig-bundle": "^7.4",
@@ -194,7 +196,7 @@
                 "issues": "https://github.com/austral-project/design-bundle/issues",
                 "source": "https://github.com/austral-project/design-bundle/tree/4.x"
             },
-            "time": "2026-12-10T15:29:46+00:00"
+            "time": "2026-12-13T18:20:01+00:00"
         },
         {
             "name": "austral/tools-bundle",
@@ -202,12 +204,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/tools-bundle.git",
-                "reference": "f993ee84ff782ec4a1768ce8bcdc06d663eaf76f"
+                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/f993ee84ff782ec4a1768ce8bcdc06d663eaf76f",
-                "reference": "f993ee84ff782ec4a1768ce8bcdc06d663eaf76f",
+                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/348fcfd933c002a444649cb08e2ae812a07b9ca7",
+                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7",
                 "shasum": ""
             },
             "require": {
@@ -216,6 +218,9 @@
                 "ext-fileinfo": "*",
                 "gedmo/doctrine-extensions": "^v3.21",
                 "php": ">=8.4 <9.0",
+                "psr/cache": "^2.0 || ^3.0",
+                "psr/clock": "^1.0",
+                "psr/log": "^1.1 || ^2.0 || ^3.0",
                 "ramsey/uuid": "^4.9",
                 "symfony/config": "^7.4",
                 "symfony/console": "^7.4",
@@ -240,11 +245,16 @@
                 "phpunit/phpunit": "^10.5 || ^11",
                 "rector/rector": "^2.0",
                 "symfony/browser-kit": "^7.4",
+                "symfony/cache": "^7.4",
                 "symfony/css-selector": "^7.4",
                 "symfony/debug-bundle": "^7.4",
+                "symfony/messenger": "^7.4",
                 "symfony/phpunit-bridge": "^7.4",
                 "symfony/stopwatch": "^7.4",
                 "symfony/web-profiler-bundle": "^7.4"
+            },
+            "suggest": {
+                "symfony/messenger": "Heartbeat of the worker messenger:consume, read by ServicesStatusChecker (email-bundle, notify-bundle)"
             },
             "default-branch": true,
             "type": "symfony-bundle",
@@ -279,7 +289,7 @@
                 "issues": "https://github.com/austral-project/tools-bundle/issues",
                 "source": "https://github.com/austral-project/tools-bundle/tree/4.x"
             },
-            "time": "2026-12-09T06:16:23+00:00"
+            "time": "2026-12-11T04:53:38+00:00"
         },
         {
             "name": "brick/math",
