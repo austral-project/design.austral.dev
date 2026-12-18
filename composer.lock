@@ -127,12 +127,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/design-bundle.git",
-                "reference": "1db4501a7c8a489720e5d5b4d2195ca4431e1636"
+                "reference": "0ddf443c672aa7d4313e137f871b0dd631ccc9f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/1db4501a7c8a489720e5d5b4d2195ca4431e1636",
-                "reference": "1db4501a7c8a489720e5d5b4d2195ca4431e1636",
+                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/0ddf443c672aa7d4313e137f871b0dd631ccc9f3",
+                "reference": "0ddf443c672aa7d4313e137f871b0dd631ccc9f3",
                 "shasum": ""
             },
             "require": {
@@ -196,7 +196,7 @@
                 "issues": "https://github.com/austral-project/design-bundle/issues",
                 "source": "https://github.com/austral-project/design-bundle/tree/4.x"
             },
-            "time": "2026-12-14T18:54:32+00:00"
+            "time": "2026-12-18T04:56:06+00:00"
         },
         {
             "name": "austral/tools-bundle",
@@ -204,12 +204,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/tools-bundle.git",
-                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7"
+                "reference": "2fa104eef031ed930237fd817b9f2f6c8c3e8f10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/348fcfd933c002a444649cb08e2ae812a07b9ca7",
-                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7",
+                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/2fa104eef031ed930237fd817b9f2f6c8c3e8f10",
+                "reference": "2fa104eef031ed930237fd817b9f2f6c8c3e8f10",
                 "shasum": ""
             },
             "require": {
@@ -289,7 +289,7 @@
                 "issues": "https://github.com/austral-project/tools-bundle/issues",
                 "source": "https://github.com/austral-project/tools-bundle/tree/4.x"
             },
-            "time": "2026-12-11T04:53:38+00:00"
+            "time": "2026-12-18T05:15:44+00:00"
         },
         {
             "name": "brick/math",
