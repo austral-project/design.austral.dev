@@ -12,9 +12,9 @@ import type { Preview } from "@sensiolabs/storybook-symfony-webpack5";
 import type { LoaderFunction } from "@storybook/types";
 import { Title, Subtitle, Description, Primary, Controls, Stories, DocsContainer } from "@storybook/blocks";
 import type { DocsContainerProps } from "@storybook/blocks";
-import { themes } from "@storybook/theming";
 import { addons } from "@storybook/preview-api";
 import { fetchTwigComponentHtml } from "../vendor/austral/design-bundle/storybook/_helper/renderTwig";
+import { docsDark, docsLight } from "./theme";
 
 if (typeof window !== "undefined")
 {
@@ -40,8 +40,8 @@ channel.on("setCurrentStory", refresh);
 channel.on("storyArgsUpdated", refresh);
 channel.on("globalsUpdated", refresh);
 
-// Docs pages in the theme of the toolbar (light or dark): the theme of Storybook for the page, the class dark on the
-// body for the design system. The globals are read at the opening of the page, then followed by the channel.
+// Docs pages in the theme of the toolbar (light or dark): the theme of the docs (theme.js: the font and the colors of
+// the design system) for the page, the class dark on the body for the design system. The globals are read at the opening of the page, then followed by the channel.
 const ThemedDocsContainer = (props: React.PropsWithChildren<DocsContainerProps>) => {
   // @ts-ignore userGlobals: Storybook 8.2+
   const globals = props.context.store?.userGlobals?.globals ?? {};
@@ -56,7 +56,7 @@ const ThemedDocsContainer = (props: React.PropsWithChildren<DocsContainerProps>)
   }, [theme]);
 
   return (
-    <DocsContainer {...props} theme={theme === "dark" ? themes.dark : themes.light}>
+    <DocsContainer {...props} theme={theme === "dark" ? docsDark : docsLight}>
       {props.children}
     </DocsContainer>
   );

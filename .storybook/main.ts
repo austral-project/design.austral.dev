@@ -8,6 +8,8 @@
  */
 
 // @ts-ignore
+import fs from "node:fs";
+// @ts-ignore
 import path from "node:path";
 // @ts-ignore
 import webpack from "webpack";
@@ -17,6 +19,20 @@ import type { StorybookConfig } from "@sensiolabs/storybook-symfony-webpack5";
 const DESIGN_BUNDLE = path.resolve(__dirname, "../vendor/austral/design-bundle");
 const DESIGN_ASSETS = path.join(DESIGN_BUNDLE, "assets");
 const PROJECT_ROOT = path.resolve(__dirname, "..");
+
+/**
+ * The CSS files of the entry "storybook-manager" of the Encore build (public/build/entrypoints.json, the names are
+ * versioned), read when the Storybook starts or is built: build the assets before. None without build.
+ */
+function managerStyles(): string[] {
+  try {
+    const entrypoints = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, "public/build/entrypoints.json"), "utf8"));
+    return entrypoints.entrypoints?.["storybook-manager"]?.css ?? [];
+  }
+  catch (error) {
+    return [];
+  }
+}
 
 const config: StorybookConfig = {
   stories: [
@@ -67,6 +83,7 @@ const config: StorybookConfig = {
   managerHead: (head) => `
     ${head}
     <link rel="icon" type="image/png" href="/bundles/australdesign/images/logo.png">
+    ${managerStyles().map((href) => `<link rel="stylesheet" href="${href}">`).join("\n    ")}
   `,
   framework: {
     name: "@sensiolabs/storybook-symfony-webpack5",

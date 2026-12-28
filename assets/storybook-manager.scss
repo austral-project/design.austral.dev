@@ -1,0 +1,12 @@
+/*!
+ * This file is part of the Austral Design Storybook package.
+ *
+ * (c) Austral <support@austral.dev>
+ *
+ * For the full copyright and license information, please view the LICENSE
+ * file that was distributed with this source code.
+ */
+
+// Entry "storybook-manager": the interface of the Storybook (font, sidebar, brand), linked by managerHead of
+// .storybook/main.ts. Not the design system: the manager is not a page of it.
+@use "@austral/design/styles/storybook/manager";

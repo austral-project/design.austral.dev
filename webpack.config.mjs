@@ -62,6 +62,8 @@ configureAustralDesign(Encore, { exports: true, illustrations: illustrations })
   .setPublicPath("/build")
   // Entry "app" read by templates/bundles/StorybookBundle/preview.html.twig and templates/storybook/page.html.twig
   .addEntry("app", "./assets/app.js")
+  // Entry "storybook-manager": the interface of the Storybook (sidebar, brand, font), linked by .storybook/main.ts
+  .addStyleEntry("storybook-manager", "./assets/storybook-manager.scss")
   .splitEntryChunks()
   .enableSingleRuntimeChunk()
   .cleanupOutputBeforeBuild()
