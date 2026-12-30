@@ -18,3 +18,45 @@ jobs:
       php-description: "Austral design system Storybook: PHP-FPM image rendering the Twig components."
       nginx-description: "Austral design system Storybook: Nginx image with the static Storybook and public files."
     secrets: inherit
+
+  # Asks for the deployment of the images of this commit and waits for its result. The address and the token are secrets of
+  # the environment "production", limited to the branch 4.x: a fork or another branch never has them.
+  deploy:
+    name: Deploy
+    needs: image
+    if: github.ref == 'refs/heads/4.x'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions: {}
+    environment:
+      name: production
+      url: https://design.austral.dev
+    steps:
+      - name: Deploy the site
+        env:
+          API: ${{ secrets.DEPLOY_API }}
+          TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          SITE: design.austral.dev
+        run: |
+          call() { curl --silent --show-error --fail --max-time 30 --header "Authorization: Bearer $TOKEN" "$@"; }
+
+          body="$(jq --null-input --arg site "$SITE" --arg commit "$GITHUB_SHA" '{
+            target: {type: "pipeline_ref_target", ref_type: "branch", ref_name: "master", selector: {type: "custom", pattern: "deploy"}},
+            variables: [{key: "SITE", value: $site}, {key: "COMMIT", value: $commit}]
+          }')"
+          run="$(call --request POST --header "Content-Type: application/json" --data "$body" "$API")"
+          id="$(jq --raw-output '.uuid | @uri' <<< "$run")"
+          echo "Deployment #$(jq --raw-output '.build_number' <<< "$run") started"
+
+          # 45 minutes at most; an error of the network does not stop the wait
+          for _ in $(seq 1 270); do
+            sleep "${WAIT:-10}"
+            state="$(call "$API/$id" || true)"
+            [ "$(jq --raw-output '.state.name // empty' <<< "$state")" = "COMPLETED" ] || continue
+            result="$(jq --raw-output '.state.result.name' <<< "$state")"
+            echo "Deployment: $result"
+            [ "$result" = "SUCCESSFUL" ]
+            exit
+          done
+          echo "::error::The deployment is not finished after 45 minutes"
+          exit 1

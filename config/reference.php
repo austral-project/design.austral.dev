@@ -87,7 +87,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     constructor?: string,
  *     from_callable?: CallbackType,
  * }
- * @psalm-type AliasType = string|array{
+ * @psalm-type AliasType = string|ReferenceConfigurator|array{
  *     alias: string,
  *     public?: bool,
  *     deprecated?: DeprecationType,
@@ -797,6 +797,20 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         paths?: list<scalar|Param|null>,
  *         default?: scalar|Param|null, // Picto rendered when the component has no name, or a name that no folder and no provider has // Default: "austral-picto/circle-help"
  *         sources?: list<scalar|Param|null>,
+ *     },
+ *     email?: array{ // Emails: their layouts and their brand
+ *         default_layout?: scalar|Param|null, // Layout of the emails that choose none // Default: "framed"
+ *         brand?: array{ // Name and logo when no provider gives them (EmailBrandProviderInterface, e.g. the domain of domain-bundle)
+ *             name?: scalar|Param|null, // Default: "Austral"
+ *             logo?: scalar|Param|null, // Path of an asset or absolute URL: PNG, JPEG or GIF, the SVG are not shown by most mail clients // Default: "bundles/australdesign/images/email/logo.png"
+ *         },
+ *         layouts?: array<array{ // Default: []
+ *             enabled?: bool|Param, // Default: true
+ *             template?: scalar|Param|null, // Twig template, which extends @AustralDesign/email/base.html.twig // Default: null
+ *             label?: scalar|Param|null, // Translation key (domain austral) or text, the name by default // Default: null
+ *             description?: scalar|Param|null, // Default: null
+ *             image?: scalar|Param|null, // Path of the asset of the thumbnail (a square) // Default: null
+ *         }>,
  *     },
  * }
  * @psalm-type WebProfilerConfig = array{
