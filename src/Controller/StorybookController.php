@@ -57,6 +57,7 @@ class StorybookController
    * @param ComponentRendererInterface $componentRenderer
    * @param Environment $twig
    * @param string $publicPath
+   * @param string $plausibleKey
    * @return void
    */
   public function __construct(
@@ -64,6 +65,7 @@ class StorybookController
     private readonly ComponentRendererInterface $componentRenderer,
     private readonly Environment $twig,
     private readonly string $publicPath,
+    private readonly string $plausibleKey = '',
   ) {
   }
 
@@ -116,6 +118,19 @@ class StorybookController
       'pageName' => $pageName,
       'template' => $this->getPageTemplate($pageName),
     ]));
+  }
+
+  /**
+   * audience
+   *
+   * Returns the key of the script of Plausible, read by the interface of the Storybook (.storybook/audience.js), or
+   * no content when the visits are not counted.
+   *
+   * @return Response
+   */
+  public function audience(): Response
+  {
+    return $this->plausibleKey === '' ? new Response(null, Response::HTTP_NO_CONTENT) : new JsonResponse(['key' => $this->plausibleKey]);
   }
 
   /**

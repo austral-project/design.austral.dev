@@ -11,6 +11,7 @@ services:
       $componentRenderer: '@ux.twig_component.component_renderer'
       $twig:              '@twig'
       $publicPath:        '%kernel.project_dir%/public'
+      $plausibleKey:      '%env(PLAUSIBLE_KEY)%'
     tags:
       - { name: controller.service_arguments }
 

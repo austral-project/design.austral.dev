@@ -14,6 +14,11 @@ app_storybook_page:
   requirements:
     pagename:   '[a-z0-9/-]+'
 
+app_storybook_audience:
+  path:         /storybook/audience
+  controller:   app.controller.storybook::audience
+  methods:      [GET]
+
 app_storybook_latest:
   path:         /storybook/latest/{file}
   controller:   app.controller.storybook::source

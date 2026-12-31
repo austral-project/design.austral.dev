@@ -21,7 +21,7 @@
     "symfony/mime": "7.4.*",
     "symfony/runtime": "7.4.*",
     "symfony/twig-bundle": "7.4.*",
-    "symfony/ux-twig-component": "^2.25",
+    "symfony/ux-twig-component": "^2.36.5",
     "symfony/webpack-encore-bundle": "^2.2",
     "symfony/yaml": "7.4.*"
   },
