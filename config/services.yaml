@@ -15,3 +15,9 @@ services:
     tags:
       - { name: controller.service_arguments }
 
+
+  ##### Storybook: the templates of the application rendered in a story leave the sandbox of Twig 3.32.1
+  # (sensiolabs/storybook-bundle 0.1.2 only disables the former global sandbox): to remove with a fixed bundle
+  App\Twig\Storybook\TrustedBodyExtension:
+    tags:
+      - { name: twig.extension }

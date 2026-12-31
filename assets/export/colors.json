@@ -1366,8 +1366,8 @@
   },
   "others-info-succes-sg": {
     "entitled": "others-info-succes-sg",
-    "color": "rgba(0, 153, 64, 1.00)",
-    "hexa": "#009940",
+    "color": "rgba(0, 103, 43, 1.00)",
+    "hexa": "#00672B",
     "css": "--others-info-succes-sg",
     "sass": "$others-info-succes-sg"
   },
@@ -1387,8 +1387,8 @@
   },
   "others-info-warning-sg": {
     "entitled": "others-info-warning-sg",
-    "color": "rgba(224, 123, 0, 1.00)",
-    "hexa": "#E07B00",
+    "color": "rgba(150, 82, 0, 1.00)",
+    "hexa": "#965200",
     "css": "--others-info-warning-sg",
     "sass": "$others-info-warning-sg"
   },
