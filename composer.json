@@ -40,7 +40,7 @@
       "austral/design-bundle": "source",
       "*": "dist"
     },
-    "sort-packages": true,
+    "sort-packages": true
   },
   "autoload": {
     "psr-4": {
